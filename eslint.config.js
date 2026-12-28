@@ -59,7 +59,12 @@ module.exports = defineConfig([
       '@typescript-eslint/no-unsafe-type-assertion': 'error',
       '@typescript-eslint/prefer-for-of': 'error',
       '@typescript-eslint/prefer-nullish-coalescing': 'error',
-      '@typescript-eslint/prefer-optional-chain': 'error',
+      '@typescript-eslint/prefer-optional-chain': [
+        'error',
+        {
+          checkIfStatements: true,
+        },
+      ],
       '@typescript-eslint/restrict-plus-operands': [
         'error',
         {
