@@ -36,6 +36,8 @@ module.exports = defineConfig([
       },
     },
     rules: {
+      // Enforce modern JavaScript
+      '@typescript-eslint/prefer-at': 'error',
       // Enforce type safety
       eqeqeq: 'error',
       'prefer-arrow-callback': 'error',
