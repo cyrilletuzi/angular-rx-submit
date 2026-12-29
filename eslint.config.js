@@ -109,7 +109,22 @@ module.exports = defineConfig([
       '@typescript-eslint/no-wrapper-object-types': 'error',
       '@typescript-eslint/require-array-sort-compare': 'error',
       '@typescript-eslint/strict-void-return': 'error',
-      '@typescript-eslint/unbound-method': 'error',
+      '@typescript-eslint/unbound-method': [
+        'error',
+        {
+          checkImplementations: true,
+        },
+      ],
+      '@typescript-eslint/no-unsafe-never': 'error',
+      '@typescript-eslint/only-throw-error': [
+        'error',
+        {
+          allowThrowingAny: false,
+          allowThrowingUnknown: false,
+        },
+      ],
+      '@typescript-eslint/prefer-promise-reject-errors': 'error',
+      '@typescript-eslint/restrict-comparison-operands': 'error',
       '@typescript-eslint/no-empty-object-type': [
         'error',
         {
