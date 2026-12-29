@@ -155,12 +155,6 @@ module.exports = defineConfig([
           allow: ['arrowFunctions'], // some callbacks are required (like in promises `.catch()`), but there is not always something to do inside
         },
       ],
-      '@typescript-eslint/no-extraneous-class': [
-        'error',
-        {
-          allowWithDecorator: true, // some Angular classes can be empty
-        },
-      ],
       // More Angular ESLint rules
       '@angular-eslint/computed-must-return': 'error',
       '@angular-eslint/consistent-component-styles': 'error',
