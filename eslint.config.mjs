@@ -5,13 +5,13 @@
 /* To learn more about Angular ESLint rules, TypeScript side: https://github.com/angular-eslint/angular-eslint/tree/main/packages/eslint-plugin/docs/rules */
 /* To learn more about Angular ESLint rules, HTML template side: https://github.com/angular-eslint/angular-eslint/tree/main/packages/eslint-plugin-template/docs/rules */
 
-const eslint = require('@eslint/js');
-const { defineConfig } = require('eslint/config');
-const tseslint = require('typescript-eslint');
-const angular = require('angular-eslint');
-const angularModern = require('eslint-plugin-angular-modern');
+import eslint from '@eslint/js';
+import { defineConfig } from 'eslint/config';
+import tseslint from 'typescript-eslint';
+import angular from 'angular-eslint';
+import angularModern from 'eslint-plugin-angular-modern';
 
-module.exports = defineConfig([
+export default defineConfig([
   {
     linterOptions: {
       reportUnusedDisableDirectives: 'error',
@@ -189,7 +189,7 @@ module.exports = defineConfig([
   },
   // Disable type-aware lint rules in JavaScript files
   {
-    files: ['**/*.js'],
+    files: ['**/*.js', '**/*.mjs'],
     ...tseslint.configs.disableTypeChecked,
   },
 ]);
